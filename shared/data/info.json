@@ -1,0 +1,83 @@
+{
+  "longitude": 74.42206469999999,
+  "input_id": "9e8d7ebe-7581-4c94-a512-26b35406833b",
+  "link": "https://www.google.com/maps/place/Adeel+Law+Firm+%28ALF%29/data=!4m7!3m6!1s0x391911c088474281:0x61cc966a915a0e38!8m2!3d31.5898997!4d74.4220647!16s%2Fg%2F11yv2qxbq6!19sChIJgUJHiMARGTkROA5akWqWzGE?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "7047172901377281592",
+  "title": "Adeel Law Firm (ALF)",
+  "categories": [
+    "Legal services"
+  ],
+  "category": "Legal services",
+  "address": "Main Bazar Gul Bahar Town, Orange Line Station No. 2, Road, Islam Park G.T Wahga Town, Lahore, 54000, Pakistan",
+  "open_hours": {},
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 304 4974788",
+  "plus_code": "HCQC+XR Lahore, Pakistan",
+  "review_count": 1,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "latitude": 31.5898997,
+  "longtitude": 74.42206469999999,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x391911c088474281:0x61cc966a915a0e38",
+  "street_view_url": "",
+  "place_id": "ChIJgUJHiMARGTkROA5akWqWzGE",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "112407825440488070791",
+    "name": "Adeel Law Firm (ALF) (Owner)",
+    "link": "https://www.google.com/maps/contrib/112407825440488070791"
+  },
+  "complete_address": {
+    "borough": "Islam Park G.T Wahga Town",
+    "street": "Main Bazar Gul Bahar Town, Orange Line Station No. 2, Road",
+    "city": "Lahore",
+    "postal_code": "54000",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Syed Hussnain (M)",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjUDG4-egimZ21lWEFnFPrLB5SJSSFAJ2sUoto-maHSFPKa6Pn01=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "",
+      "Images": null,
+      "When": "2 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tKSGRrSXlkSFJQWjFwbFNEbGtaRTUxUnpaNVkyYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/100483490146063070797/reviews?hl=en-US",
+      "posted_at_unix_micros": 1790169976280955,
+      "updated_at_unix_micros": 1790169976280955,
+      "language": "",
+      "translated_lang": "",
+      "text_original": "",
+      "text_translated": "",
+      "published_at": "2026-09-23T13:26:16.280955Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
